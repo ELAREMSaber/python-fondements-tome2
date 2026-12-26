@@ -1,0 +1,106 @@
+PYTHON : FONDEMENTS, TECHNIQUES ET APPLICATIONS
+TOME 2 : MISE EN ŒUVRE AVANCÉE
+
+RESSOURCES DES SEPT CHAPITRES
+
+                     Repères du livre     Fichiers Python
+Chapitre 1                     65                     65
+Chapitre 2                     48                     48
+Chapitre 3                     46                     47
+Chapitre 4                     15                     15
+Chapitre 5                     32                     34
+Chapitre 6                     24                     15
+Chapitre 7                     26                     31
+Total                         256                    255
+
+Ouvrir INDEX_RESSOURCES.html dans le dossier TOME2_Ressources.
+Le numéro porté par une légende désigne un emplacement dans le livre.
+Les 256 repères comprennent 251 blocs Python et, au chapitre 6, cinq
+présentations de l’arborescence, de commandes ou de la documentation.
+
+Les 255 fichiers Python incluent les modules, les tests, les générateurs
+et les trois fichiers __init__.py du chapitre 6. Plusieurs extraits
+du livre peuvent appartenir à un même module. À l’inverse, une expérience
+peut nécessiter plusieurs fichiers.
+
+Conserver chaque dossier complet : certains scripts importent les définitions
+d'autres fichiers du même chapitre. Le README ou LIRE_MOI propre à chaque
+chapitre donne les commandes et l'ordre d'exécution. Pour le chapitre 6,
+consulter Chapitre06/projet_itineraires/README.txt.
+
+ENVIRONNEMENT DE RÉFÉRENCE DU LIVRE
+
+Python 3.12.14.
+
+Le fichier requirements.txt situé un niveau au-dessus de ce dossier fixe :
+    numpy==2.3.5
+    pandas==2.2.3
+    matplotlib==3.10.8
+    scipy==1.17.0
+    scikit-learn==1.8.0
+    pygame==2.6.1
+
+Sous Linux ou macOS, depuis TOME2_Ressources :
+    python3.12 -m venv .venv
+    . .venv/bin/activate
+    python --version
+    python -m pip install -r requirements.txt
+
+Vérifier que l'interpréteur sélectionné est Python 3.12.14 pour reproduire
+la version utilisée. Sous Windows :
+    py -3.12 -m venv .venv
+    .venv\Scripts\Activate.ps1
+    python --version
+    python -m pip install -r requirements.txt
+La commande d'activation ci-dessus s'utilise dans PowerShell.
+
+pygame est facultatif si le projet du serpent n'est pas exécuté. Pour
+installer seulement les cinq bibliothèques scientifiques :
+    python -m pip install numpy==2.3.5 pandas==2.2.3 matplotlib==3.10.8 scipy==1.17.0 scikit-learn==1.8.0
+
+tkinter appartient à la bibliothèque standard de Python, mais les composants
+Tcl/Tk doivent être présents dans l'installation. Ils sont fournis par la
+distribution de Python ou par les paquets du système. Ils ne figurent pas
+dans requirements.txt. Pour vérifier le fonctionnement de la fenêtre :
+    python -m tkinter
+
+Une interface graphique nécessite un affichage accessible. Les vérifications
+de logique qui n'ouvrent pas de fenêtre peuvent être exécutées séparément.
+Les polices, les bordures et les dialogues varient avec le système graphique.
+
+UTILISATION DES PROGRAMMES
+
+Pour les chapitres 1 et 2, les README associent les fichiers aux scripts du
+livre. Les définitions importées ne nécessitent pas une exécution préalable.
+Exemple, depuis le présent dossier Ressources :
+    python Chapitre01/script_01_factorielle_recursive.py
+
+Un fichier ne contenant que des définitions peut se terminer sans affichage.
+Dans le script 1.4, l’appel sans cas de base est commenté. Le script 1.30
+est un schéma à adapter au problème choisi.
+
+Pour les chapitres 3 à 7, se placer dans le dossier indiqué avant de lancer
+un programme. Certains exemples créent des données dans le répertoire de
+travail. Respecter l'ordre entre les générateurs et les programmes qui lisent
+ces données. Les données d'exemple sont pédagogiques ; elles ne constituent
+pas des mesures expérimentales nouvelles.
+
+Pour la calculatrice du chapitre 5, conserver dans le même dossier :
+    calculatrice_logique.py
+    verifier_calculatrice.py
+    18_tk_calculator.py
+La première vérification se lance sans fenêtre avec :
+    python verifier_calculatrice.py
+
+Pour le chapitre 6, depuis Chapitre06/projet_itineraires :
+    python generer_donnees.py
+    python main.py A F
+    python -m tests.verifier
+    python -m solutions.verifier
+Le générateur refuse d'écraser un fichier existant. Pour régénérer ses
+données, renommer d'abord le fichier indiqué dans le README du projet.
+
+Les versions fixées facilitent la reproduction. La présentation de certaines
+sorties, les durées et les dernières décimales peuvent néanmoins varier avec
+le système, les bibliothèques de calcul et la machine. Pour un calcul
+aléatoire, conserver également la graine et le protocole décrits dans le livre.

@@ -1,0 +1,72 @@
+CHAPITRE 5 : INTERFACES GRAPHIQUES
+
+Ce dossier réunit les 32 scripts du chapitre et deux compléments. Exécuter les exemples
+séparément, depuis ce dossier, avec une installation de Python incluant Tk.
+La commande python -m tkinter permet de vérifier l'affichage graphique.
+
+Les préfixes numériques des noms sont des identifiants de fichiers ; ils
+ne désignent pas les numéros des scripts dans le livre.
+
+La calculatrice utilise trois fichiers dans ce même dossier :
+    calculatrice_logique.py : calcul sans interface ;
+    verifier_calculatrice.py : vérifications exécutables sans affichage ;
+    18_tk_calculator.py : interface graphique.
+
+Commandes :
+    python verifier_calculatrice.py
+    python 18_tk_calculator.py
+
+Le journal personnel crée un dossier entrees_journal dans le répertoire
+de travail. Le calendrier et les listes de tâches conservent les données
+uniquement pendant l'exécution.
+
+CORRESPONDANCE AVEC LE LIVRE
+
+    5.1   p. 213   04_tkinter_mainloop.py
+    5.2   p. 214   05_tkinter_label.py
+    5.3   p. 214   06_tkinter_button.py
+    5.4   p. 215   07_tkinter_entry.py
+    5.5   p. 215   08_tkinter_checkbutton.py
+    5.6   p. 216   09_tkinter_radiobutton.py
+    5.7   p. 217   10_tkinter_scale.py
+    5.8   p. 217   11_tkinter_text.py
+    5.9   p. 218   12_tkinter_scrollbar.py
+    5.10   p. 218   tkinter_listes_choix.py
+    5.11   p. 220   13_tkinter_pack.py
+    5.12   p. 220   14_tkinter_grid.py
+    5.13   p. 221   15_tkinter_place.py
+    5.14   p. 222   16_tkinter_hover_leave_event.py
+    5.15   p. 223   17_tkinter_event_coordinates_key.py
+    5.16   p. 224   calculatrice_logique.py
+    5.17   p. 226   verifier_calculatrice.py
+    5.18   p. 227   18_tk_calculator.py
+    5.19   p. 229   19_tkinter_canvas.py
+    5.20   p. 230   20_tkinter_menu_dialog.py
+    5.21   p. 231   21_style_widget.py
+    5.22   p. 232   22_tkinter_filedialog.py
+    5.23   p. 233   23_tkinter_canvas_animation.py
+    5.24   p. 240   24_tk_ex01.py   · Exercice 5.1 — Dessiner une étoile par segments
+    5.25   p. 241   25_tk_ex02.py   · Exercice 5.2 — Composer des formes par segments
+    5.26   p. 242   26_tk_ex03.py   · Exercice 5.3 — Convertisseur d’unités
+    5.27   p. 244   28_tk_ex05.py   · Exercice 5.4 — Convertisseur de devises
+    5.28   p. 247   29_tk_ex06.py   · Exercice 5.5 — Liste de tâches
+    5.29   p. 250   27_tk_ex04.py   · Exercice 5.6 — Journal personnel
+    5.30   p. 253   30_tk_ex07.py   · Exercice 5.7 — Gestionnaire de tâches scolaires
+    5.31   p. 257   32_tk_calendrier.py   · Exercice 5.8 — Calendrier scolaire
+    5.32   p. 261   31_tk_quiz_ex08.py   · Exercice 5.9 — Questionnaire à choix multiples
+
+COMPLÉMENTS
+
+calcul_par_lots.py montre comment conserver un résultat partiel et rendre
+régulièrement la main à Tk grâce à after. Il additionne les carrés des entiers
+de 0 à 99 999 par lots de mille, sans modifier de fichier.
+
+Pour contrôler la création des fenêtres des chapitres 5 et 7, avec un affichage
+Tk disponible :
+    python verifier_fenetres.py
+Sous Linux avec Xvfb installé :
+    xvfb-run -a python verifier_fenetres.py
+
+Le contrôle ferme chaque fenêtre après un bref passage dans la boucle
+d'événements. Il ne vérifie pas toute l'interaction ni l'apparence. Les données
+éventuellement créées sont isolées dans un répertoire temporaire par programme.
